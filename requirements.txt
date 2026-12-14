@@ -4,3 +4,4 @@ requests
 lxml
 fake-useragent
 cloudscraper
+aiofiles
