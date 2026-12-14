@@ -1,7 +1,10 @@
+aiohttp
 pyTelegramBotAPI
 beautifulsoup4
 requests
-lxml
 fake-useragent
-cloudscraper
+urllib3
 aiofiles
+cloudscraper
+undetected-chromedriver
+selenium
